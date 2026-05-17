@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido de Guia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <header>
+        <menu id="menu-bt">
+            <span></span>
+            <span></span>
+            <span></span>
+        </menu>
+        <h3>SETOR SAÚDE</h3>
+        <h3 style="padding: 10px;">CFRP</h3>
+    </header>
+    <div class="list-M-BT" id="L-bt">
+        <button id="IN">Inicio</button>
+        <button id="CM">Agendar Consulta Médica</button>
+        <button id="CO">Agendar Consulta Odontológica</button>
+        <button id="PG">Pedir Guia</button>
+    </div>
+    <section>
+        <div class="form">
+        <div class="bt_div">
+            <button class="BT active" id="BT">Consulta</button>
+            <button class="BT" id="BT">Exame</button>
+        </div>
+        <form id="F" method="post" action="pedirguia.php" class="F active">
+            <h2>Pedido de Consulta</h2>
+            <input required name="name" placeholder="Nome" type="text">
+            <input required name="nip" placeholder="NIP" type="number">
+            <input required name="tel" placeholder="Telefone" type="tel">            
+            <input required name="mc" type="text" placeholder="Motivo da Guia" name="" id="">
+            <select name="lc" required>
+            <option value="Itamed">Itamed</option>
+            <option value="Acesso_Saúde">Acesso Saúde</option>
+            <option value="Cipac">Cipac</option>
+            <option value="Oftalmofoz">Oftalmofoz</option>
+        </select>
+            <select name="especialista" required>
+            <option value="clinico_geral">Clínico Geral</option>
+            <option value="cardiologia">Cardiologia</option>
+            <option value="dermatologia">Dermatologia</option>
+            <option value="pediatria">Pediatria</option>
+        </select>
+            <input type="submit">
+        </form>
+        <form id="F" action="pedirguia-exame.php" method="post" class="F">
+            <h2>Pedido de Exame</h2>
+            <input required placeholder="Nome" type="text">
+            <input required placeholder="NIP" type="number">
+            <input required placeholder="Telefone" type="tel">
+            <input required type="text" placeholder="Motivo da Guia" name="" id="">
+            <select name="lc" required>
+            <option value="Itamed">Itamed</option>
+            <option value="Acesso_Saúde">Acesso Saúde</option>
+            <option value="Cipac">Cipac</option>
+            <option value="Oftalmofoz">Oftalmofoz</option>
+        </select>
+            <select name="especialista" required>
+            <option value="Wxame_de_Sangue">Exame de Sangue</option>
+            <option value="ultrassom">ultrassom</option>
+            <option value="Tomografia">Tomografia</option>
+            <option value="oftalmologico">oftalmologico</option>
+        </select>
+            <input type="submit">
+        </form>
+        </div>
+    </section>
+    <footer></footer>
+        <script src="main.js"></script>
+
+</body>
+</html>

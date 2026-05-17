@@ -1,0 +1,166 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+:root{
+    --cor-1: #0a0a33;
+    --cor-2: #FFFFFF;
+    --cor-3: #0084ff;
+    --cor-4: #0077e7;
+    --cor-5: #006dd3;
+}
+
+body{
+    height: 500px;
+}
+
+header{
+    color:white;
+    display: flex;
+    width: 100%;
+    height: 5%;
+    justify-content: space-between;
+    background-color: var(--cor-1);
+    box-shadow: black 0 4px 8px;
+    padding:5px 0;
+    align-items: center;
+}
+menu{
+    width:50px;
+    height:100%;
+    padding: 5px;
+}
+menu span{
+    background-color: var(--cor-3);
+    display: block;
+    justify-content: space-between;
+    margin: 1px;
+    height: 30%;
+}
+.list-M-BT{
+    display: block;
+    height: 100%;
+    width: 70%;
+    position: absolute;
+    background-color: white;
+    box-shadow: 0px 4px 8px;
+    transition: all 0.5s ease;
+    opacity: 0;
+    transform: translateX(-100%);
+}
+.list-M-BT.active{
+    opacity: 1;
+    transform: translateX(0);
+}
+.list-M-BT button{
+    color: white;
+    border: 0;
+    background-color: var(--cor-3);
+    width: 100%;
+    height: 5%;
+    padding: 20px 0;
+    font-size: large;
+}
+.list-M-BT button:hover{
+    background-color: var(--cor-4);
+}
+.list-M-BT button:active{
+    background-color: var(--cor-5);
+}
+menu:hover span{
+    background-color: var(--cor-4);
+}
+menu:active span{
+    background-color: var(--cor-5);
+}
+
+.AC{
+    justify-self: center;
+    box-shadow: 0 4px 8px;
+    border-radius: 10px;
+    width: 70%;
+    height: 100px;
+    padding: 5px;
+    display: block;
+    margin-top: 10px;
+    
+}
+
+.form{
+    padding-top: 0;
+    margin: 10px;
+    box-shadow: 0 4px 8px;
+    border-radius: 10px;
+
+}
+.F{
+    display: none;
+}
+.F.active{
+    display: block;
+    padding: 20px;
+
+}
+
+.bt_div{
+    display: flex;
+}
+.BT{
+    font-size: larger;
+    transition: all 0.3s ease;
+    transform: background-color var(--cor-3);
+}
+
+.BT:first-child{
+    background-color: var(--cor-3);
+    color: white;
+    border: 0;
+    padding: 5px;
+    width: 50%;
+    border-top-left-radius: 10px;
+
+}
+.BT:last-child{
+    background-color: var(--cor-3);
+    color: white;
+    border: 0;
+    padding: 5px;
+    width: 50%;
+    border-top-right-radius: 10px;
+
+}
+.BT:hover{
+    background-color: var(--cor-4);  
+}
+.BT.active{
+        background-color: var(--cor-5);
+}
+
+@media screen and (min-width: 768px) {
+    .form{
+        margin: 10px 20%;
+    }
+    .list-M-BT{
+        width:30%;
+    }
+}
+
+.Con{
+    color: white;
+    background-color: var(--cor-3);
+    padding: 5px;
+    border-radius: 5px;
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+}
+div h1{
+    padding: 10px;
+}
+div h1:hover{
+    background-color: var(--cor-4);
+}
+div h1:active{
+    background-color: var(--cor-5);
+}
